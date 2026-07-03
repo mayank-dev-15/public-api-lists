@@ -1171,4 +1171,6 @@
 |              [Weather Hacks](http://weather.livedoor.com/weather_hacks/)               | Weather, for Japan                                                                                                             |    No    |  No   |   No    |
 |                      [Weatherbit](https://www.weatherbit.io/api)                       | Weather                                                                                                                        | `apiKey` |  Yes  | Unknown |
 
+| [Indian Meteorological Department](https://mausam.imd.gov.in/) | Weather forecasts and meteorological data for India | No | Yes | Unknown |
+
 **[⬆ Back to Index](#index)**
